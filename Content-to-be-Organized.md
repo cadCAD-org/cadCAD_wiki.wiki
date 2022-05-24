@@ -1,5 +1,5 @@
 
-#[Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
+# [Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
 ## [cadCAD Study Group 1STOPSHOP Notion](https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a)
 - cadcad Formal Specification paper: [https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf](https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf)
 - cadCAD Crash Course (Tyler’s working document) [https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad](https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad)
