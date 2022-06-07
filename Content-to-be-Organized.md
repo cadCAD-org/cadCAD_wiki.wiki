@@ -1,9 +1,9 @@
-# [cadCAD Onboarding tl;dr Notion](https://www.notion.so/cadcad/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2)
+# cadCAD Wiki
+Resources for learning and applying cadCAD
 
 ***
 
-# [Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
-## [cadCAD Study Group 1STOPSHOP Notion](https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a)
+## From the <a href="https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a">cadCAD Study Group 1STOPSHOP</a>
 - <a href="https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf">cadcad Formal Specification paper</a>
 - <a href="https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad">cadCAD Crash Course (Tyler’s working document)</a>
 - <a href="https://calendar.google.com/calendar/u/0?cid=Y2FkY2FkLm9yZ0BnbWFpbC5jb20">cadcad public events calendar</a>
@@ -12,15 +12,21 @@
     - <a href="https://docs.google.com/presentation/d/1TRTztwxR8cj-8_CNKPw0VA5MDncf-yDECK6oCa0_pUY/edit#slide=id.g10ff7271c52_0_584">Slides</a>
 - <a href="https://github.com/cadCAD-org/cadcad-ri/">cadCAD Reference Implementation</a>
 - <a href="https://github.com/tylerdmace/cadcad-rps">Rock, Paper, Scissors model</a>
-
+### System Diagrams - Concepts
 - <a href="https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/">Casual Loop Diagrams how-to</a>
-- [https://github.com/CADLabs/ethereum-economic-model](https://github.com/CADLabs/ethereum-economic-model)
-- [https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#](https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#)
-- helpful GUI for casual loop diagrams [https://ncase.me/loopy/](https://ncase.me/loopy/)
-- Param selection under uncertainty
-    - [https://www.youtube.com/watch?v=lgug3f6Qz6I](https://www.youtube.com/watch?v=lgug3f6Qz6I)
-    - [https://medium.com/block-science/how-to-perform-parameter-selection-under-uncertainty-976931ba7e5d](https://medium.com/block-science/how-to-perform-parameter-selection-under-uncertainty-976931ba7e5d)
-- tool to help w param selection: [https://shap.readthedocs.io/en/latest/index.html](https://shap.readthedocs.io/en/latest/index.html)
+### System Diagrams - Tools
+- <a href="https://ncase.me/loopy/">Loopy</a>
+- <a href="https://draw.io">DrawIO</a>
+- <a href="https://www.lucidchart.com/pages/">LucidChart</a>
+- <a href="https://plantuml.com">PlantML</a>
+- <a href="https://mermaid-js.github.io/mermaid/">MermaidJS</a>
+
+### Parameter selection
+- <a href="https://www.youtube.com/watch?v=lgug3f6Qz6I">OMNIPool Engineering and Simulations - Session 06 - Parameter selection under uncertainty</a>
+- <a href="https://medium.com/block-science/how-to-perform-parameter-selection-under-uncertainty-976931ba7e5d">Blockscience: How to Perform Parameter Selection Under Uncertainty</a>
+- <a href="https://shap.readthedocs.io/en/latest/index.html">SHAP</a>
+
+### <a href="https://github.com/CADLabs/ethereum-economic-model">Ethereum Economic Model</a>
 
 ***
 
