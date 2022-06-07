@@ -4,8 +4,8 @@
 
 # [Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
 ## [cadCAD Study Group 1STOPSHOP Notion](https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a)
-- cadcad Formal Specification paper: [https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf](https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf)
-- cadCAD Crash Course (Tyler’s working document) [https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad](https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad)
+- <a href=https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf](https://github.com/cadCAD-org/cadcad-ri/blob/master/docs/formal_specification.pdf>cadcad Formal Specification paper</a>
+- <a href=https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad](https://cadcad.readthedocs.io/en/latest/crashcourse.html#what-is-cadcad>cadCAD Crash Course (Tyler’s working document)</a>
 - cadcad public events calendar [https://calendar.google.com/calendar/u/0?cid=Y2FkY2FkLm9yZ0BnbWFpbC5jb20](https://calendar.google.com/calendar/u/0?cid=Y2FkY2FkLm9yZ0BnbWFpbC5jb20)
 - cadCAD Community Call #16 - cadCAD 1.0 announcement
     - Recording https://www.youtube.com/watch?v=cA8YBWcLo40
@@ -13,7 +13,7 @@
 - cadCAD Reference Implementation repo: [https://github.com/cadCAD-org/cadcad-ri/](https://github.com/cadCAD-org/cadcad-ri/)
 - Rock, Paper, Scissors model: [https://github.com/tylerdmace/cadcad-rps](https://github.com/tylerdmace/cadcad-rps)
 
-- Casual Loop Diagrams how-to [https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/](https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/)
+- <a href=https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/](https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/>Casual Loop Diagrams how-to</a>
 - [https://github.com/CADLabs/ethereum-economic-model](https://github.com/CADLabs/ethereum-economic-model)
 - [https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#](https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#)
 - helpful GUI for casual loop diagrams [https://ncase.me/loopy/](https://ncase.me/loopy/)
