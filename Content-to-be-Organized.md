@@ -10,8 +10,8 @@
 - cadCAD Community Call #16 - cadCAD 1.0 announcement
     - <a href="https://www.youtube.com/watch?v=cA8YBWcLo40">Recording</a>
     - <a href="https://docs.google.com/presentation/d/1TRTztwxR8cj-8_CNKPw0VA5MDncf-yDECK6oCa0_pUY/edit#slide=id.g10ff7271c52_0_584">Slides</a>
-- cadCAD Reference Implementation repo: [https://github.com/cadCAD-org/cadcad-ri/](https://github.com/cadCAD-org/cadcad-ri/)
-- Rock, Paper, Scissors model: [https://github.com/tylerdmace/cadcad-rps](https://github.com/tylerdmace/cadcad-rps)
+- <a href="https://github.com/cadCAD-org/cadcad-ri/">cadCAD Reference Implementation</a>
+- <a href="https://github.com/tylerdmace/cadcad-rps">Rock, Paper, Scissors model</a>
 
 - <a href="https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/">Casual Loop Diagrams how-to</a>
 - [https://github.com/CADLabs/ethereum-economic-model](https://github.com/CADLabs/ethereum-economic-model)
