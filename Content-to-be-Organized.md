@@ -1,4 +1,4 @@
-# cadCAD Wiki
+# # cadCAD Wiki
 Resources for learning and applying cadCAD
 
 ***
@@ -28,6 +28,9 @@ Resources for learning and applying cadCAD
 
 ### <a href="https://github.com/CADLabs/ethereum-economic-model">Ethereum Economic Model</a>
 
+### Planning for next cadCAD study group
+- <a href="https://www.notion.so/Intro-to-Complex-Systems-Engineering-3cfe16ac8d104fef86fa2cfdea56aa14">Intro to Complex Systems Engineering</a>
+
 ***
 
 # BSCI Notion
@@ -56,55 +59,51 @@ Resources for learning and applying cadCAD
 
 ## Academic Papers
 
-[[Foundations of Cryptoeconomic Systems](https://epub.wu.ac.at/7309/8/Foundations%20of%20Cryptoeconomic%20Systems.pdf)](https://epub.wu.ac.at/7309/8/Foundations%20of%20Cryptoeconomic%20Systems.pdf)
+- <a href="https://epub.wu.ac.at/7309/8/Foundations%20of%20Cryptoeconomic%20Systems.pdf">Foundations of Cryptoeconomic Systems</a>
 
-[[[From Curved Bonding to Configuration Spaces](https://epub.wu.ac.at/7381/1/zargham_shorish_paruch.pdf)](https://epub.wu.ac.at/7381/1/zargham_shorish_paruch.pdf)]
+- <a href="https://epub.wu.ac.at/7381/1/zargham_shorish_paruch.pdf">From Curved Bonding to Configuration Spaces</a>
 
-[[[Economic Games as Estimators](https://epub.wu.ac.at/7433/1/zargham_paruch_shorish.pdf)](https://epub.wu.ac.at/7433/1/zargham_paruch_shorish.pdf)]
+- <a href="https://epub.wu.ac.at/7433/1/zargham_paruch_shorish.pdf">Economic Games as Estimators</a>
 
-[[[Sweetbridge Discount Tokens](https://sweetbridge.com/assets/docs/WP-Sweetbridge-Discount-Tokens.pdf)](https://sweetbridge.com/assets/docs/WP-Sweetbridge-Discount-Tokens.pdf)]
+- <a href="https://sweetbridge.com/assets/docs/WP-Sweetbridge-Discount-Tokens.pdf">Sweetbridge Discount Tokens</a>
 
-[[ZX master’s thesis arxiv, maybe Penn](https://www.notion.so/ZX-master-s-thesis-arxiv-maybe-Penn-93ad4ee33fc24672861076350c7e65da)]
+- <a href="https://arxiv.org/abs/1907.00899">Engineering Token Economy with System Modeling, Zixuan Zhang</a>
 
-[[Modeling Stochastic Dynamical Systems](https://appliednetsci.springeropen.com/articles/10.1007/s41109-020-0254-9)
+- <a href="https://appliednetsci.springeropen.com/articles/10.1007/s41109-020-0254-9">Modeling Stochastic Dynamical Systems</a>
 
-[[Insolar inspired paper](https://www.notion.so/Insolar-inspired-paper-66d54e334dfb413bbcf71636a24e637f)]
+- <a href="https://zora.fleek.co/ipfs/bafybeib7kz5utcnvqgrrlcivrzw76ipjpjoebdf2ekuwl3pdke4nufvhqq">Insolar inspired paper</a>
 
-[[State Space Modeling Framework (Hosted on ICCS 2018)](https://www.notion.so/State-Space-Modeling-Framework-Hosted-on-ICCS-2018-536b665bc4f64cc6bd455f3d9b99b403)]
+- <a href="https://block.science/images/modeling-framework.pdf?v=603efdd7c909f39d33cde3e95b40aeb0">State Space Modeling Framework (Hosted on ICCS 2018)]</a>
 
 ## Talks and Presentations
-Palladium Podcast 62: Michael Zargham on Society As a Complex System
+- <a href="https://palladiummag.com/2021/08/04/palladium-podcast-62-michael-zargham-on-society-as-a-complex-system/">Palladium Podcast 62: Michael Zargham on Society As a Complex System</a>
 
-[[Institutional Reform in the Age of Cryptography](https://www.notion.so/Institutional-Reform-in-the-Age-of-Cryptography-757e57af2c8b43b9a425499a7994d9ed)](https://www.notion.so/Institutional-Reform-in-the-Age-of-Cryptography-757e57af2c8b43b9a425499a7994d9ed)
+- <a href="https://www.youtube.com/watch?v=SxFXC_aTrLQ">Institutional Reform in the Age of Cryptography</a>
 
-[[Diversity of DAOs](https://www.notion.so/Diversity-of-DAOs-23c7bfd4254c483391e283982c20dede)](https://www.notion.so/Diversity-of-DAOs-23c7bfd4254c483391e283982c20dede)
+- <a href="https://www.youtube.com/watch?v=75769EjciVk">Diversity of DAOs</a>
 
-[[Systems Engineering & Sustainable Economies](https://www.notion.so/Systems-Engineering-Sustainable-Economies-258aaa1ef2394034b226a8b5e10886d7)](https://www.notion.so/Systems-Engineering-Sustainable-Economies-258aaa1ef2394034b226a8b5e10886d7)
+- <a href="https://www.youtube.com/watch?v=qq75YM1Ns1E">Systems Engineering & Sustainable Economies</a>
 
-[[Fields Institute talk — Blockchain, Network Science and Dynamical Systems](https://www.notion.so/Fields-Institute-talk-Blockchain-Network-Science-and-Dynamical-Systems-3f021a9742c84b61b465f8a61f2a6d28)](https://www.notion.so/Fields-Institute-talk-Blockchain-Network-Science-and-Dynamical-Systems-3f021a9742c84b61b465f8a61f2a6d28)
+- <a href="https://www.youtube.com/watch?v=HvSdRgx2Z4M">Fields Institute talk — Blockchain, Network Science and Dynamical Systems</a>
 
-[[TE Zurich lectures?](https://www.notion.so/TE-Zurich-lectures-e63a462997c848e6813687ed5a293aa1)](https://www.notion.so/TE-Zurich-lectures-e63a462997c848e6813687ed5a293aa1)
+- <a href="https://www.youtube.com/watch?v=xRqXAlpWl0Y">Token Engineering in Practice</a>
 
-[[Token Engineering in Practice](https://www.notion.so/Token-Engineering-in-Practice-2e238a512f7f430687456d2d1afb3377)](https://www.notion.so/Token-Engineering-in-Practice-2e238a512f7f430687456d2d1afb3377)
+- <a href="https://www.youtube.com/watch?v=HldQF_MJN_Y">MIT Crypto Systems Talk</a>
 
-[[MIT Crypto Systems Talk](https://www.notion.so/MIT-Crypto-Systems-Talk-48499376ffce4f54a4c0796c0b64ec8c)](https://www.notion.so/MIT-Crypto-Systems-Talk-48499376ffce4f54a4c0796c0b64ec8c)
+- <a href="https://www.youtube.com/watch?v=MXxi8MHzZH8">Reimagining the Science Commons</a>
 
-[[Reimagining the Science Commons](https://www.notion.so/Reimagining-the-Science-Commons-5b6f32b02bbb43cda9fe5e3bfad558f8)](https://www.notion.so/Reimagining-the-Science-Commons-5b6f32b02bbb43cda9fe5e3bfad558f8)
+- <a href="https://www.notion.so/Algorithmic-Realism-modeling-a48d362027cd4ee0b5677d72bb44c525">Algorithmic Realism & modeling</a>
 
-[[Algorithmic Realism & modeling](https://www.notion.so/Algorithmic-Realism-modeling-a48d362027cd4ee0b5677d72bb44c525)](https://www.notion.so/Algorithmic-Realism-modeling-a48d362027cd4ee0b5677d72bb44c525)
+- <a href="https://www.youtube.com/watch?v=IyNvoYuSFII">Cybernetics talk Web3 2019</a>
 
-[[Cybernetics talk ](https://www.notion.so/Cybernetics-talk-c2ead3f2029e4fc0982c522e93838528)](https://www.notion.so/Cybernetics-talk-c2ead3f2029e4fc0982c522e93838528)
+- <a href="https://www.youtube.com/watch?v=PW1i8radIAs">Complex Systems Discussion 2 CES Summit 2019</a>
 
-[[Complex Systems Discussion 2](https://www.notion.so/Complex-Systems-Discussion-2-0122df687c494a35b072691f13f9c40c)](https://www.notion.so/Complex-Systems-Discussion-2-0122df687c494a35b072691f13f9c40c)
+- <a href="https://www.youtube.com/watch?v=2aig-09Raiw">Foundations of Cryptoeconomic Systems.  Non-Con April 2020</a>
 
-[[Non-Con talk](https://www.notion.so/Non-Con-talk-233974a00d154916a6d88ab66eedb943)](https://www.notion.so/Non-Con-talk-233974a00d154916a6d88ab66eedb943)
+- <a href="https://www.youtube.com/watch?v=xQuuQvEDwkY">Computer Aided Governance: Data Science meets Mechanism Design Odyssey Connect 2020</a>
 
-[[Intro to Complex Systems Engineering](https://www.notion.so/Intro-to-Complex-Systems-Engineering-3cfe16ac8d104fef86fa2cfdea56aa14)](https://www.notion.so/Intro-to-Complex-Systems-Engineering-3cfe16ac8d104fef86fa2cfdea56aa14)
+- <a href="https://www.youtube.com/watch?v=6qx-kp0j4eE">Socio-technical Systems: Engineering Analysis & Ethics</a>
 
-[[Computer Aided Governance: Data Science meets Mechanism Design](https://www.notion.so/Computer-Aided-Governance-Data-Science-meets-Mechanism-Design-09f96a78873e4717b10590dd87ebfcdd)](https://www.notion.so/Computer-Aided-Governance-Data-Science-meets-Mechanism-Design-09f96a78873e4717b10590dd87ebfcdd)
+- <a href="https://www.youtube.com/watch?v=P-5PITsn26g">Systems Innovation Conviction Voting + Commons Stack</a>
 
-[[Socio-technical Systems: Engineering Analysis & Ethics](https://www.notion.so/Socio-technical-Systems-Engineering-Analysis-Ethics-edc02ce10b1245349240f022ed504f52)](https://www.notion.so/Socio-technical-Systems-Engineering-Analysis-Ethics-edc02ce10b1245349240f022ed504f52)
-
-[[Systems Innovation Conviction Voting + Commons Stack](https://www.notion.so/Systems-Innovation-Conviction-Voting-Commons-Stack-f173512840d64c35aaf81e35bf66574f)](https://www.notion.so/Systems-Innovation-Conviction-Voting-Commons-Stack-f173512840d64c35aaf81e35bf66574f)
-
-[[Jamsheed: Engineering Token Incentives](https://www.notion.so/Jamsheed-Engineering-Token-Incentives-cf7f5061dad442a6a81ee11cdb5ae156)](https://www.notion.so/Jamsheed-Engineering-Token-Incentives-cf7f5061dad442a6a81ee11cdb5ae156)
+- <a href="https://www.youtube.com/watch?v=9C2xgMSi3Fs">Jamsheed: Engineering Token Incentives</a>
