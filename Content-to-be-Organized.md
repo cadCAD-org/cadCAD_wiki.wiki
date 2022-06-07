@@ -1,3 +1,5 @@
+#
+[https://www.notion.so/cadcad/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2](cadCAD Onboarding TL;DR)
 
 # [Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
 ## [cadCAD Study Group 1STOPSHOP Notion](https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a)
