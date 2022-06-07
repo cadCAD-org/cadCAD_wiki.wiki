@@ -1,5 +1,6 @@
-#
-[https://www.notion.so/cadcad/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2](cadCAD Onboarding TL;DR)
+# [cadCAD Onboarding tl;dr Notion](https://www.notion.so/cadcad/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2)
+
+***
 
 # [Token Engineering cadCAD Study Group Notion](https://www.notion.so/te-academy/cadCAD-Study-Group-Program-Outline_v3-40fc268bb66d4c2a98a46c0de145669a)
 ## [cadCAD Study Group 1STOPSHOP Notion](https://www.notion.so/cadCAD-Study-Group-1STOPSHOP-2be36712694048719e3a0223da94b51a)
@@ -12,8 +13,6 @@
 - cadCAD Reference Implementation repo: [https://github.com/cadCAD-org/cadcad-ri/](https://github.com/cadCAD-org/cadcad-ri/)
 - Rock, Paper, Scissors model: [https://github.com/tylerdmace/cadcad-rps](https://github.com/tylerdmace/cadcad-rps)
 
-
-- cadCAD Legacy on-boarding [https://www.notion.so/cadcad/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2](https://www.notion.so/cadCAD-Onboarding-TL-DR-e0da826e676344ee94d71d39d65d4fc2)
 - Casual Loop Diagrams how-to [https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/](https://thesystemsthinker.com/fine-tuning-your-causal-loop-diagrams-part-i/)
 - [https://github.com/CADLabs/ethereum-economic-model](https://github.com/CADLabs/ethereum-economic-model)
 - [https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#](https://lucid.app/lucidchart/c7656072-e601-4ec4-a44b-0a15c9a5700d/view?page=6ixELR2S369e#)
@@ -23,7 +22,7 @@
     - [https://medium.com/block-science/how-to-perform-parameter-selection-under-uncertainty-976931ba7e5d](https://medium.com/block-science/how-to-perform-parameter-selection-under-uncertainty-976931ba7e5d)
 - tool to help w param selection: [https://shap.readthedocs.io/en/latest/index.html](https://shap.readthedocs.io/en/latest/index.html)
 
-
+***
 
 # BSCI Notion
 ## Glossary of Technical Terms
