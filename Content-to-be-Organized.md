@@ -33,29 +33,6 @@ Resources for learning and applying cadCAD
 
 ***
 
-# BSCI Notion
-## Glossary of Technical Terms
-
-- [[BlockScience Master Glossary](https://docs.google.com/spreadsheets/d/1a_-jPn28TsGDsJLOnjX9z7W5oSib_llHJhMFn1PxKrk/edit#gid=0)](https://docs.google.com/spreadsheets/d/1a_-jPn28TsGDsJLOnjX9z7W5oSib_llHJhMFn1PxKrk/edit#gid=0) (GSheets) - Central depository of frequently used terms; living document and dynamically linked to "Client-ready Standard Glossary"
-- [[Client-ready Standard Glossary (GDoc)](https://docs.google.com/document/d/1dDJs4U8hnFRXQh1DED6xxOAINVGi-VqgPraNX0WnGgM/edit)](https://docs.google.com/document/d/1dDJs4U8hnFRXQh1DED6xxOAINVGi-VqgPraNX0WnGgM/edit) - Ready for use with clients, customizable (only) via BlockScience Master Glossary
-
-## Academic Publication Overview
-
-- [[Academic Publication Overview](https://docs.google.com/spreadsheets/d/15jjGWecwerEre3rmqZPdGbd9_YU3__K5YRzpZ9xtTk4/edit#gid=0)](https://docs.google.com/spreadsheets/d/15jjGWecwerEre3rmqZPdGbd9_YU3__K5YRzpZ9xtTk4/edit#gid=0) - List of our academic publications incl. one-paragraph and one-sentence summaries, and ready-to-send email templates for easy sharing.
-
-## Selected Complexity Theory Reading
-
-- [[A Brief History of Systems Science, Chaos and Complexity](https://medium.com/age-of-awareness/a-brief-history-of-systems-science-chaos-and-complexity-d9198b1a198d)](https://medium.com/age-of-awareness/a-brief-history-of-systems-science-chaos-and-complexity-d9198b1a198d) - Crisp and short Medium article, shareable as a light intro to the field
-
-## Analyst reports
-
-- [[Decentralized Borrowing Protocols](https://docs.google.com/spreadsheets/u/1/d/1_6RE_bp9X2ExjST1V7e1ewJ2qviuWNncuQoERs_kTog/edit?usp=sharing)](https://docs.google.com/spreadsheets/u/1/d/1_6RE_bp9X2ExjST1V7e1ewJ2qviuWNncuQoERs_kTog/edit?usp=sharing) - June 2020 Snapshot
-- [[LITE Report Collection](https://drive.google.com/drive/u/1/folders/11wm1O2Cmd5D0sstz0WCquwyAytE6FYMA)](https://drive.google.com/drive/u/1/folders/11wm1O2Cmd5D0sstz0WCquwyAytE6FYMA) - Short reports created by Sergei for our engagement teams
-- [[Blockchain Governance (June 2019)](https://docs.google.com/document/d/1hN-2__JUzKRMqhkQM9aAfEytTVA_h6qgZoShdmD2png/edit?usp=sharing)](https://docs.google.com/document/d/1hN-2__JUzKRMqhkQM9aAfEytTVA_h6qgZoShdmD2png/edit?usp=sharing) - Overview of governance mechanisms
-- [[Blockchain Interoperability (May 2019)](https://docs.google.com/document/d/1tS8Zz0leZ0aQGfGwCYAAzeHgHLRyRwNeBe05xqdpXuM/edit?usp=sharing)](https://docs.google.com/document/d/1tS8Zz0leZ0aQGfGwCYAAzeHgHLRyRwNeBe05xqdpXuM/edit?usp=sharing) - Overview of different approaches to interoperability
-- [[Staking & Slashing (May 2019)](https://docs.google.com/document/d/15OlnRlCWp1btVsTtiKkvbR80shE_xLhTaqrGD8-1hYE/edit?usp=sharing)](https://docs.google.com/document/d/15OlnRlCWp1btVsTtiKkvbR80shE_xLhTaqrGD8-1hYE/edit?usp=sharing) - Overview of staking & slashing mechanisms and performance of blockchain projects,
-- [[Blockchain Tech Overview (2018)](https://drive.google.com/file/d/1jnhhs5MFyQQV9a1CDBEKnBqQ0_RxrMho/view)](https://drive.google.com/file/d/1jnhhs5MFyQQV9a1CDBEKnBqQ0_RxrMho/view) - Overview of blockchain platforms
-- [[HyperLedger Overview (2018)](https://docs.google.com/document/d/1vW2BuzHTdVWPS1PrPui4oqzyTAHMZu2sOxb5kJlKj6g/edit?usp=sharing)](https://docs.google.com/document/d/1vW2BuzHTdVWPS1PrPui4oqzyTAHMZu2sOxb5kJlKj6g/edit?usp=sharing) - Overview of IBM's Hyperledger projects
 
 ## Academic Papers
 
