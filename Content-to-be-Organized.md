@@ -1,4 +1,4 @@
-# # cadCAD Wiki
+# cadCAD Wiki
 Resources for learning and applying cadCAD
 
 ***
